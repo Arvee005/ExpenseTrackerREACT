@@ -1,0 +1,5 @@
+body { font-family: Arial; background: #f0f0f0; }
+.container { width: 500px; margin: 20px auto; background: #fff; padding: 20px; border-radius: 10px; }
+.add-expense input, .add-expense select { margin: 5px; padding: 5px; }
+.add-expense button { padding: 5px 10px; }
+.expense-list li { display: flex; justify-content: space-between; padding: 5px; border-bottom: 1px solid #ddd; }
